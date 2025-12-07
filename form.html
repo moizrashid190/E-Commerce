@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    
+</head>
+  <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            height: 100px;
+            width: 100vw;
+            background-color: burlywood;
+            transition: height 0.4s;
+            display: flex;
+            align-items: center;
+            padding-left: 20px;
+        }
+        .ri-menu-line{
+            display: none;
+        }
+        .container{
+            height: calc(100vh - 100px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        form{
+            height: 400px;
+            width: 300px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px 2px rgb(184, 184, 184);
+            padding-top: 20px;
+            padding-left: 22px;
+
+        }
+        .fields-container{
+            display: flex;
+            flex-direction: column;
+            margin: 15px 0px;
+        }
+        .inputField{
+            width: 90%;
+            font-size: 20px;
+            outline: none;
+        }
+        #signup{
+            font-size: 22px;
+            width: 90%;
+            background-color: rgb(166, 89, 239);
+            color: white;
+            border: 0;
+            border-radius: 5px;
+            height: 30px;
+        }
+        .requiredLabel{
+            color: red;
+            font-size: 14px;
+            display: none;
+        }
+        @media screen and (max-width: 500px){
+            .ri-menu-line{
+                display: inline;
+                font-size: 50px;
+            }
+        }
+    </style>
+<body>
+    <nav>
+         <h1>sign up</h1>
+        </nav>
+        <div class="container">
+            <form>
+                <h2>sign up</h2>
+                <div class="fields-container">
+                <label for="firstname">FirstName</label>
+                <input type="text" id="firstname" class="inputField">
+                </div>
+                      <div class="fields-container">
+                <label for="LaststName">LaststName</label>
+                <input type="text" id="LaststName" class="inputField">
+                </div>
+                      <div class="fields-container">
+                <label for="Email">Email</label>
+                <input type="email" id="email" class="inputField">
+                </div>
+                      <div class="fields-container">
+                <label for="Password">Password</label>
+                <input type="password" id="password" class="inputField">
+                </div>
+                      <div class="fields-container">
+                <label for="Confirmpassword">Confirm password</label>
+                <input type="confirmpassword" id="Confirmpassword" class="inputField">
+                </div>
+                <button id="signup">sign up</button>
+            </form>
+        </div>
+        
+<script src="/java script.html/form-2.js"></script>
+
+
+
+
+
+
+   
+</body>
+</html>
